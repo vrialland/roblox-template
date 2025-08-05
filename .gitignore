@@ -1,0 +1,14 @@
+# Project place file
+/{{project}}.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+# Wally
+Packages/
+ServerPackages/
+wally.lock
+
+# Types, generated with `wally-package-types -s sourcemap.json Packages/`
+sourcemap.json
