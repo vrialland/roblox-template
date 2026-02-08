@@ -12,3 +12,6 @@ wally.lock
 
 # Types, generated with `wally-package-types -s sourcemap.json Packages/`
 sourcemap.json
+
+# Claude Code local settings
+.claude/settings.local.json

@@ -58,3 +58,9 @@ rojo serve
 ```
 
 For more help, check out [the Rojo documentation](https://rojo.space/docs).
+
+## AI Agent Skills
+
+This template ships with a Roblox game development skill for AI coding agents (Claude Code, Gemini, etc.), providing helper scripts, templates, and reference resources.
+
+Source: [greedychipmunk/agent-skills](https://github.com/greedychipmunk/agent-skills/tree/main/roblox-game-developer)
