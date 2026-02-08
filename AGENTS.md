@@ -78,6 +78,10 @@ The Rojo configuration maps:
 - **Type Safety**: Leverage Luau's type system for better code reliability
 - **Code Style**: Use StyLua formatting (automatically applied on save)
 
+## Documentation Lookup
+
+When you need documentation for any library or API (Roblox, Luau, Rojo, Wally, etc.), ALWAYS use the **Context7 MCP server** to fetch up-to-date docs and code examples before answering or writing code.
+
 ## Tools Configuration
 
 - **Rojo**: Version 7.6.1 for filesystem sync
