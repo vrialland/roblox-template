@@ -67,6 +67,11 @@ The Rojo configuration maps:
 - Shared code to `ReplicatedStorage.Shared`
 - Dependencies to `ReplicatedStorage.Packages` and `ServerScriptService.ServerPackages`
 
+## Git Conventions
+
+- **Conventional Commits**: All commit messages MUST follow the [Conventional Commits](https://www.conventionalcommits.org/) specification (e.g. `feat:`, `fix:`, `chore:`, `docs:`, `refactor:`)
+- **Language**: All commit messages, PR descriptions, code comments, and documentation MUST be written in English
+
 ## Coding Standards
 
 - **Strict Typing**: All scripts MUST use `--!strict` at the top of every file
@@ -75,7 +80,7 @@ The Rojo configuration maps:
 
 ## Tools Configuration
 
-- **Rojo**: Version 7.5.1 for filesystem sync
+- **Rojo**: Version 7.6.1 for filesystem sync
 - **Wally**: Version 0.3.2 for package management
 - **Selene**: Configured with Roblox standard library for linting
 - **StyLua**: Default formatter for Luau files (configured in VS Code settings)
