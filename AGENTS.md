@@ -84,7 +84,7 @@ When you need documentation for any library or API (Roblox, Luau, Rojo, Wally, e
 
 ## Tools Configuration
 
-- **Rojo**: Version 7.6.1 for filesystem sync
-- **Wally**: Version 0.3.2 for package management
+- **Rojo**: Filesystem sync
+- **Wally**: Package management
 - **Selene**: Configured with Roblox standard library for linting
 - **StyLua**: Default formatter for Luau files (configured in VS Code settings)
