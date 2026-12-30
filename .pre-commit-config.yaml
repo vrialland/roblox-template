@@ -1,0 +1,31 @@
+repos:
+  - repo: builtin
+    hooks:
+      - id: check-json
+      - id: check-yaml
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: check-case-conflict
+
+  - repo: local
+    hooks:
+      - id: selene
+        name: Lint Luau (selene)
+        entry: selene src/
+        language: system
+        files: ^src/.*\.luau$
+        pass_filenames: false
+
+      - id: luau-typecheck
+        name: Type-check Luau (luau-lsp)
+        entry: tools/scripts/luau-typecheck.sh
+        language: system
+        files: ^(src/.*\.luau|default\.project\.json)$
+        pass_filenames: false
+
+      - id: lune-unit-tests
+        name: Run Luau unit tests (Lune)
+        entry: tools/scripts/run-unit-tests.sh
+        language: system
+        files: ^(src/(shared|server)/.*\.luau|tests/unit/.*\.luau)$
+        pass_filenames: false

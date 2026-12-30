@@ -5,10 +5,18 @@
 /*.rbxlx.lock
 /*.rbxl.lock
 
+# Any built place files
+/*.rbxlx
+/*.rbxl
+
 # Wally
 Packages/
 ServerPackages/
+DevPackages/
 wally.lock
+
+# Tool caches
+.cache/
 
 # Types, generated with `wally-package-types -s sourcemap.json Packages/`
 sourcemap.json
@@ -18,3 +26,22 @@ sourcemap.json
 
 .DS_Store
 
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Blender backup and temp files
+*.blend1
+*.blend2
+*.blend@
+
+# Local secrets
+.env
+.env.*
+!.env.example

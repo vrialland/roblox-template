@@ -7,3 +7,7 @@ realm = "shared"
 [dependencies]
 
 [server-dependencies]
+
+[dev-dependencies]
+Jest = "jsdotlua/jest@3.10.0"
+JestGlobals = "jsdotlua/jest-globals@3.10.0"
